@@ -1,0 +1,264 @@
+.hero.install-hero {
+  min-height: 0;
+  background: radial-gradient(ellipse at 80% 26%, #124832, #041e16 58%, #02130e 100%);
+}
+
+.hero.install-hero::before,
+.hero.install-hero::after {
+  display: none;
+}
+
+.install-hero .hero-grid {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-areas: "heading photos" "details photos" "panel panel";
+  align-items: center;
+  gap: 22px clamp(24px, 4vw, 56px);
+  max-width: 1500px;
+  min-height: 0;
+  margin-inline: auto;
+  padding: clamp(36px, 5vw, 70px) clamp(20px, 5vw, 76px) clamp(24px, 3.2vw, 48px);
+  text-align: left;
+}
+
+.install-hero .hero-grid > .install-hero-heading,
+.install-hero .hero-grid > .install-hero-details {
+  min-width: 0;
+  margin: 0;
+}
+
+.install-hero-heading {
+  grid-area: heading;
+  align-self: end;
+}
+
+.install-hero-details {
+  grid-area: details;
+  align-self: start;
+}
+
+.install-hero .hero-grid .hero-panel {
+  grid-area: panel;
+  justify-self: center;
+  margin-top: 14px;
+}
+
+.install-hero h1 {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-size: clamp(42px, 4.3vw, 68px);
+  text-wrap: balance;
+}
+
+.install-hero .hero-copy {
+  max-width: 48ch;
+  margin-inline: 0;
+}
+
+.install-hero .hero-actions {
+  justify-content: flex-start;
+}
+
+.install-carousel {
+  grid-area: photos;
+  min-width: 0;
+  margin: 0;
+}
+
+.install-carousel-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #06130f;
+  border: 1px solid #cda75680;
+  border-radius: 14px;
+  box-shadow: 0 16px 48px #0005;
+}
+
+.install-carousel img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.install-carousel img[data-fit="contain"] {
+  object-fit: contain;
+}
+
+.install-carousel img[data-fit="front"] {
+  object-position: center 71%;
+}
+
+.install-carousel [hidden] {
+  display: none;
+}
+
+.install-carousel img.is-entering {
+  z-index: 1;
+}
+
+.install-carousel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding-top: 10px;
+}
+
+.install-carousel-caption {
+  color: #fff1ca;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.install-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.install-carousel-count {
+  min-width: 3rem;
+  text-align: center;
+  color: #fff1ca;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.install-carousel button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 9px;
+  border: 1px solid #cda75680;
+  border-radius: 8px;
+  background: #0a2b20;
+  color: #fff7df;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.install-carousel button:hover {
+  background: #164532;
+}
+
+.install-carousel button[data-step] {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.install-carousel-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.instagram-work-layout.with-install-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  grid-template-areas: "intro gallery" "social gallery";
+  align-items: start;
+}
+
+.with-install-photos .instagram-work-copy {
+  grid-area: intro;
+}
+
+.with-install-photos .instagram-work-feed {
+  grid-area: social;
+}
+
+.install-work-photos {
+  grid-area: gallery;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 20px);
+}
+
+.install-work-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid #cda75666;
+  border-radius: 10px;
+  background: #06130f;
+}
+
+.install-work-photos img[data-fit="contain"] {
+  object-fit: contain;
+}
+
+.install-work-photos img[data-fit="front"] {
+  object-position: center 71%;
+}
+
+@media (max-width: 900px) {
+  .install-hero .hero-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "heading" "photos" "details" "panel";
+    text-align: center;
+  }
+
+  .install-hero .hero-grid > .install-hero-heading,
+  .install-hero .hero-grid > .install-hero-details {
+    justify-self: center;
+  }
+
+  .install-hero h1 {
+    max-width: 21ch;
+    margin-inline: auto;
+    margin-bottom: 0;
+  }
+
+  .install-hero .hero-copy {
+    max-width: 53ch;
+    margin-inline: auto;
+  }
+
+  .install-hero .hero-actions {
+    justify-content: center;
+  }
+
+  .install-carousel {
+    width: min(100%, 680px);
+    justify-self: center;
+  }
+
+  .instagram-work-layout.with-install-photos {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "gallery" "social";
+  }
+}
+
+@media (max-width: 480px) {
+  .install-hero .hero-grid {
+    padding-inline: 5%;
+  }
+
+  .install-hero h1 {
+    font-size: clamp(36px, 10vw, 44px);
+  }
+
+  .install-carousel-frame {
+    border-radius: 10px;
+  }
+
+  .install-carousel-footer {
+    justify-content: center;
+  }
+
+  .install-work-photos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

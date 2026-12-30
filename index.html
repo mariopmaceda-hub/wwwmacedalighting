@@ -25,8 +25,9 @@
 <meta name="twitter:image:alt" content="Front of a home with a brick chimney and colorful Christmas lights, installed by Maceda Lighting.">
 <link rel="image_src" href="https://wwwmacedalighting.netlify.app/assets/social/front-house-night-20261021.webp">
 <link rel="stylesheet" href="/assets/public-site.css">
-<link rel="preload" as="image" href="/assets/christmas-magic.svg">
 <link rel="stylesheet" href="/assets/christmas-theme.css">
+<link rel="stylesheet" href="/assets/home-install-carousel.css">
+<script src="/assets/home-install-carousel.js" defer></script>
 <link rel="stylesheet" href="/assets/instagram-gallery.css">
 <link rel="stylesheet" href="/assets/analytics.css">
 <script src="/assets/analytics.js" defer></script>
@@ -37,19 +38,39 @@
   <div class="navlinks">
     <a href="#services">Services</a>
     <a href="#work">Our work</a>
-    <a href="#process">Process</a><a href="/visualizer/">Design Your Home</a>
+    <a href="#process">Process</a>
     <a href="tel:+13234807447">323-480-7447</a>
     <a class="nav-cta" href="#quote">Get a free quote</a>
   </div>
 </nav>
 
-<header id="top" class="hero">
+<header id="top" class="hero install-hero">
   <div class="hero-grid">
-    <div>
+    <div class="install-hero-heading">
       <div class="eyebrow">Professional Holiday Lighting</div>
       <h1>Christmas lighting, designed like it belongs there.</h1>
+    </div>
+    <figure class="install-carousel" aria-label="Completed Maceda Lighting projects" data-install-carousel>
+      <div class="install-carousel-frame">
+        <img src="/assets/portfolio/festive-welcome-night-640.webp" srcset="/assets/portfolio/festive-welcome-night-640.webp 640w, /assets/portfolio/festive-welcome-night-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 55vw" width="1280" height="960" fetchpriority="high" alt="Brick-chimney home with colorful roofline lights and a curved entrance path">
+        <img src="/assets/portfolio/install-02-640.webp" srcset="/assets/portfolio/install-02-640.webp 640w, /assets/portfolio/install-02-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 55vw" width="1200" height="1600" loading="lazy" hidden data-fit="front" alt="Home decorated with red and white Christmas lights, wreaths and light-wrapped palms">
+        <img src="/assets/portfolio/install-03-640.webp" srcset="/assets/portfolio/install-03-640.webp 640w, /assets/portfolio/install-03-1206.webp 1206w" sizes="(max-width: 900px) 92vw, 55vw" width="1206" height="403" loading="lazy" hidden data-fit="contain" alt="Panoramic view of a home with bright white roofline lights and illuminated landscaping">
+        <img src="/assets/portfolio/classic-warm-white-night-640.webp" srcset="/assets/portfolio/classic-warm-white-night-640.webp 640w, /assets/portfolio/classic-warm-white-night-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 55vw" width="1280" height="960" loading="lazy" hidden alt="White home with warm-white Christmas lights outlining the roof and porch">
+      </div>
+      <figcaption class="install-carousel-footer">
+        <span class="install-carousel-caption">Completed installs</span>
+        <div class="install-carousel-controls" hidden>
+          <button type="button" data-rotation aria-label="Pause photo rotation">Pause</button>
+          <button type="button" data-step="-1" aria-label="Previous project">‹</button>
+          <span class="install-carousel-count" aria-hidden="true">1 of 4</span>
+          <button type="button" data-step="1" aria-label="Next project">›</button>
+        </div>
+        <span class="install-carousel-status" aria-live="polite"></span>
+      </figcaption>
+    </figure>
+    <div class="install-hero-details">
       <p class="hero-copy">Custom lighting that follows the architecture of your property, installed with clean routing, maintained through the season, and removed when the holidays are over.</p>
-      <div class="hero-actions"><a class="btn" href="/visualizer/">DESIGN MY HOME</a>
+      <div class="hero-actions">
         <a class="btn gold" href="#quote">GET YOUR FREE QUOTE</a>
         <a class="btn ghost" href="tel:+13234807447">CALL / TEXT 323-480-7447</a>
       </div>
@@ -63,7 +84,6 @@
       <div class="panel-row"><strong>Post-season removal</strong>A clear finish to the season without leaving you the cleanup.</div>
     </aside>
   </div>
-  <span class="holiday-caption">Holiday design inspiration · AI illustration</span>
 </header>
 
 <div class="trustbar" aria-label="Service highlights">
@@ -88,7 +108,6 @@
   </div>
 </section>
 
-<section class="section viz-teaser"><div class="viz-teaser-grid"><div><div class="eyebrow">Customer visualizer</div><h2>See a lighting direction on your own home.</h2><p>Upload your property, choose Design It For Me or Design My Home, make fast lighting changes, then create a realistic final preview before requesting your quote.</p></div><a class="btn gold" href="/visualizer/">DESIGN MY HOME</a></div></section>
 <section id="services" class="section services">
   <div class="section-head">
     <div><div class="eyebrow" style="color:#8d2927">Services</div><h2>One holiday lighting company. A complete seasonal experience.</h2></div>
@@ -116,12 +135,18 @@
 </section>
 
 <section id="work" class="section instagram-work" aria-labelledby="portfolio-title">
-  <div class="instagram-work-layout">
+  <div class="instagram-work-layout with-install-photos">
     <div class="instagram-work-copy">
       <p class="eyebrow">Our work</p>
       <h2 id="portfolio-title">Recent installations</h2>
       <p class="section-lead">See our latest Christmas lighting projects, from classic rooflines to full-property displays.</p>
       <a class="instagram-work-link" href="https://www.instagram.com/macedalighting/" target="_blank" rel="noopener noreferrer" data-analytics="instagram-portfolio">View @macedalighting on Instagram</a>
+    </div>
+    <div class="install-work-photos" role="group" aria-label="Photos of recent installations">
+      <img src="/assets/portfolio/festive-welcome-night-640.webp" srcset="/assets/portfolio/festive-welcome-night-640.webp 640w, /assets/portfolio/festive-welcome-night-1280.webp 1280w" sizes="(max-width: 480px) 90vw, (max-width: 900px) 46vw, 30vw" width="1280" height="960" loading="lazy" decoding="async" alt="Brick-chimney home with colorful roofline lights and a curved entrance path">
+      <img src="/assets/portfolio/install-02-640.webp" srcset="/assets/portfolio/install-02-640.webp 640w, /assets/portfolio/install-02-1200.webp 1200w" sizes="(max-width: 480px) 90vw, (max-width: 900px) 46vw, 30vw" width="1200" height="1600" loading="lazy" decoding="async" data-fit="front" alt="Home decorated with red and white Christmas lights, wreaths and light-wrapped palms">
+      <img src="/assets/portfolio/install-03-640.webp" srcset="/assets/portfolio/install-03-640.webp 640w, /assets/portfolio/install-03-1206.webp 1206w" sizes="(max-width: 480px) 90vw, (max-width: 900px) 46vw, 30vw" width="1206" height="403" loading="lazy" decoding="async" data-fit="contain" alt="Panoramic view of a home with bright white roofline lights and illuminated landscaping">
+      <img src="/assets/portfolio/classic-warm-white-night-640.webp" srcset="/assets/portfolio/classic-warm-white-night-640.webp 640w, /assets/portfolio/classic-warm-white-night-1280.webp 1280w" sizes="(max-width: 480px) 90vw, (max-width: 900px) 46vw, 30vw" width="1280" height="960" loading="lazy" decoding="async" alt="White home with warm-white Christmas lights outlining the roof and porch">
     </div>
     <div class="instagram-work-feed">
       <iframe
